@@ -25,7 +25,7 @@ Team Members:
 
 - Kaushiki Pandey (S26CSEU2638) – Transactions Module, Search/Filters & Testing
 
-- Jagrati Jethani (S26CSEU2640) – Budgets, Savings Goals & Local Storage Persistence
+- Jagrati Jethani (S26CSEU2641) – Budgets, Savings Goals & Local Storage Persistence
 
 
 
